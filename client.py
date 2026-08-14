@@ -1,48 +1,89 @@
 from socket import socket, AF_INET, SOCK_STREAM
 
-
 def main():
-    clientSocket = socket(AF_INET, SOCK_STREAM)
-    clientSocket.connect(('127.0.0.1', 12001))          # 3-way handshake
-    log("connesssione riuscita")
+    #connessione al socket
+    clientSocket = socket(AF_INET,SOCK_STREAM)
+    clientSocket.connect(('127.0.0.1',12001))
+    log("Connessione Riuscita")
+    print("...Connected....")
     try:
-        username=input("inserisci una username: ")
-        status=sndUsername(clientSocket,username)
+        sndUsername(clientSocket)
         while(True):
-            sentence = input('Input: ')
-            status=sndMsg(clientSocket,sentence)
-            if(status==1):
-                break;
-    except (KeyboardInterrupt,EOFError):            # premi Ctrl+C
-        print("\nChiusura della connessione...")
+
+            mode = menu()
+            while(True):
+                try:
+                    status=funzionalita[mode](clientSocket)
+                    if(status in [200,298]):
+                        log(f"status:{status}")
+                    elif(status==299):
+                        log(f"status:{status}")
+                        break
+                    else:
+                        log(f"ERROR status:{status}")
+                except(KeyboardInterrupt,EOFError):
+                    print(f"\nTorno al menù...")
+                    break
+ 
+    except(KeyboardInterrupt,EOFError):
+        print(f"\nChiusura della connessione")
+
     finally:
         clientSocket.close()
-        log("connessione terminata")
+        log("Connessione terminata")
 
-def sndUsername(clientSocket,user):
-        mess=f"setuser;{user}"
+    #selezione menu funzionalita
+
+def menu():
+    print("Benvenuto\nSeleziona una delle seguenti modalità:")
+    for elem in funzionalita.keys():
+        print(elem)
+    while True:
+        sel = input(">: ")
+        if sel in funzionalita:        # 'in dict' controlla le chiavi
+            return sel                 # valido → esci e restituisci
+        print("non valida")
+
+
+def sndUsername(clientSocket):
+        username=input("inserisci la tua username >: ")
+        print(username)
+        mess=f"setuser;{username}"
+        print(mess)
         clientSocket.send(mess.encode())                # niente indirizzo: la connessione lega i due estremi
         resp=clientSocket.recv(1024).decode()
-        if(resp.strip()=="200"):
-            return 0
-        else:
-            return 1
+        print(resp)
         
-def sndMsg(clientSocket,msg):
+def sndMsg(clientSocket):
+    
+    msg="message;"+input("inserisci il messaggio >: ")
     clientSocket.send(msg.encode())                # niente indirizzo: la connessione lega i due estremi
-
     resp=clientSocket.recv(1024).decode()
     if(resp.strip()=="chiudo"):
-        return 1
+        return 299
     print(f"From Server:\n{resp}")
-    return 0
+    return 200
+
+def onlineList(clientSocket):
+    clientSocket.send("list".encode())
+    resp=clientSocket.recv(1024).decode()
+    print(resp)
+    return 299
+    
 
 def log(inputText):
     with open("clientLog.txt", "a") as f:
         f.write(f"{inputText}\n")
+    return 200
 
-def genera_id(n=5):
-    return ''.join(random.choices(string.ascii_letters + string.digits, k=n))
+funzionalita={
+    "setUser":sndUsername,
+    "sendMessage":sndMsg,
+    "onlineList":onlineList,
+    "quit":quit
+}
 
 if __name__ == "__main__":
     main()
+
+

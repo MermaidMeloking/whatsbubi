@@ -177,3 +177,81 @@ connessione terminata
 connesssione riuscita
 connessione terminata
 connessione terminata
+connesssione riuscita
+connessione terminata
+connesssione riuscita
+connesssione riuscita
+connessione terminata
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+ERROR status:messaggio ricevuto
+Connessione terminata
+Connessione Riuscita
+ERROR status:messaggio ricevuto
+connessione terminata
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+status:299
+Connessione terminata
+Connessione Riuscita
+status:299
+ERROR status:None
+ERROR status:None
+Connessione terminata
+Connessione Riuscita
+ERROR status:None
+Connessione terminata
+Connessione Riuscita
+status:299
+ERROR status:None
+Connessione terminata
+Connessione Riuscita
+ERROR status:None
+Connessione terminata
+Connessione Riuscita
+ERROR status:None
+Connessione terminata
+Connessione Riuscita
+ERROR status:None
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+Connessione terminata
+Connessione Riuscita
+status:200
+Connessione terminata
+Connessione Riuscita
+ERROR status:None
+Connessione terminata
+Connessione Riuscita
+ERROR status:None
+Connessione terminata
+Connessione Riuscita
+ERROR status:None
+Connessione Riuscita
+status:299
+ERROR status:None
+ERROR status:None
+status:200
+ERROR status:None
+status:200
+Connessione terminata
+Connessione terminata

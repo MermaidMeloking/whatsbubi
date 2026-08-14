@@ -150622,3 +150622,91 @@ inviato Client connessi: 2
       marco - ('127.0.0.1', 51192)
  to ('127.0.0.1', 51192)
 Porta liberata, server terminato.
+inviato 200 to ('127.0.0.1', 41640)
+inviato messaggio ricevuto to ('127.0.0.1', 41640)
+Porta liberata, server terminato.
+inviato 200 to ('127.0.0.1', 59724)
+inviato messaggio ricevuto to ('127.0.0.1', 59724)
+inviato messaggio ricevuto to ('127.0.0.1', 59724)
+inviato 200 to ('127.0.0.1', 51580)
+inviato messaggio ricevuto to ('127.0.0.1', 51580)
+inviato messaggio ricevuto to ('127.0.0.1', 59724)
+Porta liberata, server terminato.
+inviato 200 to ('127.0.0.1', 36394)
+inviato messaggio ricevuto to ('127.0.0.1', 36394)
+inviato Prima di procedere esegui il comando setuser seguito dalla tua username
+ to ('127.0.0.1', 47938)
+inviato Prima di procedere esegui il comando setuser seguito dalla tua username
+ to ('127.0.0.1', 46200)
+inviato 200 to ('127.0.0.1', 54110)
+inviato messaggio ricevuto to ('127.0.0.1', 54110)
+inviato messaggio ricevuto to ('127.0.0.1', 54110)
+inviato 200 to ('127.0.0.1', 43538)
+inviato messaggio ricevuto to ('127.0.0.1', 43538)
+inviato 200 to ('127.0.0.1', 51164)
+inviato messaggio ricevuto to ('127.0.0.1', 51164)
+inviato 200 to ('127.0.0.1', 49390)
+Porta liberata, server terminato.
+inviato 200 to ('127.0.0.1', 35816)
+inviato messaggio ricevuto to ('127.0.0.1', 35816)
+inviato 200 to ('127.0.0.1', 50266)
+inviato messaggio ricevuto to ('127.0.0.1', 50266)
+inviato 200 to ('127.0.0.1', 60090)
+inviato Client connessi: 1
+      bubi - ('127.0.0.1', 60090)
+ to ('127.0.0.1', 60090)
+inviato 200 to ('127.0.0.1', 38406)
+inviato Client connessi: 2
+      bubi - ('127.0.0.1', 60090)
+      andrea - ('127.0.0.1', 38406)
+ to ('127.0.0.1', 38406)
+inviato messaggio ricevuto to ('127.0.0.1', 60090)
+Porta liberata, server terminato.
+inviato 200 to ('127.0.0.1', 56298)
+inviato messaggio ricevuto to ('127.0.0.1', 56298)
+inviato 200 to ('127.0.0.1', 59896)
+inviato Client connessi: 2
+      duce
+ - ('127.0.0.1', 56298)
+      andrea
+ - ('127.0.0.1', 59896)
+ to ('127.0.0.1', 59896)
+inviato messaggio ricevuto to ('127.0.0.1', 59896)
+Porta liberata, server terminato.
+inviato 200 to ('127.0.0.1', 60800)
+inviato messaggio ricevuto to ('127.0.0.1', 60800)
+inviato messaggio ricevuto to ('127.0.0.1', 60800)
+Porta liberata, server terminato.
+inviato 200 to ('127.0.0.1', 43956)
+Porta liberata, server terminato.
+inviato 200 to ('127.0.0.1', 35470)
+Porta liberata, server terminato.
+Porta liberata, server terminato.
+Porta liberata, server terminato.
+Porta liberata, server terminato.
+Porta liberata, server terminato.
+inviato 200 a prova
+Porta liberata, server terminato.
+inviato 200 a prova
+Porta liberata, server terminato.
+inviato 200 a andrea
+Porta liberata, server terminato.
+inviato 200 a prova
+inviato chiudo a prova
+connessione chiusa con prova
+Porta liberata, server terminato.
+inviato 200 a prova
+inviato messaggio ricevuto a andrea
+inviato 200 a Andr
+inviato Client connessi: 2
+      andrea - ('127.0.0.1', 45054)
+      Andr - ('127.0.0.1', 33290)
+ a Andr
+inviato messaggio ricevuto a sendMessage
+inviato messaggio ricevuto a sdsa
+inviato messaggio ricevuto a Andr
+inviato messaggio ricevuto a Andrea
+inviato messaggio ricevuto a Andrea
+inviato messaggio ricevuto a Andrea
+connessione chiusa con Andrea
+Porta liberata, server terminato.
