@@ -255,3 +255,39 @@ ERROR status:None
 status:200
 Connessione terminata
 Connessione terminata
+Connessione Riuscita
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+status:200
+Connessione terminata
+Connessione Riuscita
+Connessione Riuscita
+status:299
+status:200
+status:200
+status:200
+status:200

@@ -150710,3 +150710,42 @@ inviato messaggio ricevuto a Andrea
 inviato messaggio ricevuto a Andrea
 connessione chiusa con Andrea
 Porta liberata, server terminato.
+Porta liberata, server terminato.
+inviato 200 a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato messaggio ricevuto a andrea
+inviato 200 a bubi
+inviato 200 a bina
+inviato Client connessi: 2
+      bubi - ('127.0.0.1', 38634)
+      bina - ('127.0.0.1', 50956)
+ a bina
+inviato messaggio ricevuto a bina
+inviato messaggio ricevuto a bina
+inviato messaggio ricevuto a bina
+inviato messaggio ricevuto a bubi
